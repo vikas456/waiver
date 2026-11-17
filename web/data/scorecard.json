@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-11-15T20:06:40+00:00",
+ "updated": "2026-11-17T21:26:10+00:00",
  "weeks": [
   {
    "week": 2,
@@ -2313,11 +2313,300 @@
      "closer": "model"
     }
    ]
+  },
+  {
+   "week": 10,
+   "overall": {
+    "site": 0.8715,
+    "consensus": 0.7825,
+    "last4": 0.776
+   },
+   "positions": {
+    "QB": {
+     "site": 0.9211,
+     "consensus": 0.8763,
+     "last4": 0.7903,
+     "pairs": 1116
+    },
+    "RB": {
+     "site": 0.8718,
+     "consensus": 0.8033,
+     "last4": 0.7875,
+     "pairs": 4851
+    },
+    "TE": {
+     "site": 0.8647,
+     "consensus": 0.7399,
+     "last4": 0.8191,
+     "pairs": 3118
+    },
+    "WR": {
+     "site": 0.8285,
+     "consensus": 0.7104,
+     "last4": 0.7071,
+     "pairs": 11907
+    }
+   },
+   "calls": [
+    {
+     "id": "00-0033873",
+     "name": "Patrick Mahomes",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 5,
+     "consensusRank": 12,
+     "finish": 1,
+     "points": 35.4,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039150",
+     "name": "Bryce Young",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 9,
+     "consensusRank": 16,
+     "finish": 23,
+     "points": 8.1,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039163",
+     "name": "C.J. Stroud",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 4,
+     "consensusRank": 11,
+     "finish": 9,
+     "points": 20.4,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039851",
+     "name": "Drake Maye",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 11,
+     "consensusRank": 4,
+     "finish": 27,
+     "points": 3.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0033106",
+     "name": "Jared Goff",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 15,
+     "consensusRank": 8,
+     "finish": 10,
+     "points": 20.4,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039923",
+     "name": "J.J. McCarthy",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 26,
+     "consensusRank": 21,
+     "finish": 13,
+     "points": 17.1,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038551",
+     "name": "Kendre Miller",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 40,
+     "consensusRank": 91,
+     "finish": 70,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038797",
+     "name": "Emanuel Wilson",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 26,
+     "consensusRank": 66,
+     "finish": 101,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0034975",
+     "name": "Justice Hill",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 42,
+     "consensusRank": 68,
+     "finish": 29,
+     "points": 8.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041027",
+     "name": "Jeremiyah Love",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 105,
+     "consensusRank": 37,
+     "finish": 116,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041013",
+     "name": "Emmett Johnson",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 62,
+     "consensusRank": 40,
+     "finish": 3,
+     "points": 35.1,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0040878",
+     "name": "Mike Washington Jr.",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 58,
+     "consensusRank": 39,
+     "finish": 45,
+     "points": 3.7,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038618",
+     "name": "Xavier Hutchinson",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 59,
+     "consensusRank": 96,
+     "finish": 16,
+     "points": 15.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0033555",
+     "name": "Mack Hollins",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 52,
+     "consensusRank": 78,
+     "finish": 42,
+     "points": 9.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039894",
+     "name": "Xavier Worthy",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 29,
+     "consensusRank": 55,
+     "finish": 132,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039075",
+     "name": "Puka Nacua",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 136,
+     "consensusRank": 17,
+     "finish": 142,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039849",
+     "name": "Marvin Harrison Jr.",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 98,
+     "consensusRank": 58,
+     "finish": 133,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039915",
+     "name": "Ladd McConkey",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 74,
+     "consensusRank": 35,
+     "finish": 131,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034753",
+     "name": "Mark Andrews",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 20,
+     "consensusRank": 29,
+     "finish": 2,
+     "points": 16.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039066",
+     "name": "Michael Mayer",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 15,
+     "consensusRank": 23,
+     "finish": 27,
+     "points": 3.8,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0040737",
+     "name": "Terrance Ferguson",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 92,
+     "consensusRank": 20,
+     "finish": 103,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034829",
+     "name": "Mike Gesicki",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 32,
+     "consensusRank": 17,
+     "finish": 40,
+     "points": 1.9,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036040",
+     "name": "Juwan Johnson",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 30,
+     "consensusRank": 19,
+     "finish": 24,
+     "points": 4.8,
+     "closer": "experts"
+    }
+   ]
   }
  ],
  "calls": {
-  "model": 113,
-  "experts": 70,
+  "model": 125,
+  "experts": 81,
   "even": 1
  }
 }

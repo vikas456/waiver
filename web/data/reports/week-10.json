@@ -1,0 +1,238 @@
+{
+  "week": 10,
+  "season": 2026,
+  "title": "Week 10: how the picks actually did",
+  "date": "17 November 2026",
+  "summary": "In week 10, Waiver ordered players correctly 87.2% of the time, ahead of expert consensus on 78.2%.",
+  "sections": [
+    {
+      "heading": "Against the experts",
+      "paragraphs": [
+        "Every pair of players at the same position whose scores finished at least two points apart, and how often each source put them in the right order. A player whose team played and who did not counts as the zero he scored."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "87.2%"
+          ],
+          [
+            "Expert consensus",
+            "78.2%"
+          ],
+          [
+            "Going by recent points",
+            "77.6%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Against Sleeper's projections",
+      "paragraphs": [
+        "Over the 328 players both Waiver and Sleeper projected, scored the same way on the same games. Sleeper's numbers were captured before the games."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "78.3%"
+          ],
+          [
+            "Sleeper",
+            "77.3%"
+          ]
+        ]
+      },
+      "notes": [
+        "11981 pairs counted."
+      ]
+    },
+    {
+      "heading": "The calls against consensus",
+      "paragraphs": [
+        "The players Waiver ranked furthest from the experts before the week. It was nearer the finish on 12 of 23."
+      ],
+      "table": {
+        "columns": [
+          "Player",
+          "Waiver",
+          "Experts",
+          "Finished",
+          "Nearer"
+        ],
+        "rows": [
+          [
+            "Patrick Mahomes",
+            "QB5",
+            "QB12",
+            "QB1 \u00b7 35.4",
+            "Waiver"
+          ],
+          [
+            "Bryce Young",
+            "QB9",
+            "QB16",
+            "QB23 \u00b7 8.1",
+            "Experts"
+          ],
+          [
+            "C.J. Stroud",
+            "QB4",
+            "QB11",
+            "QB9 \u00b7 20.4",
+            "Experts"
+          ],
+          [
+            "Drake Maye",
+            "QB11",
+            "QB4",
+            "QB27 \u00b7 3.0",
+            "Waiver"
+          ],
+          [
+            "Jared Goff",
+            "QB15",
+            "QB8",
+            "QB10 \u00b7 20.4",
+            "Experts"
+          ],
+          [
+            "J.J. McCarthy",
+            "QB26",
+            "QB21",
+            "QB13 \u00b7 17.1",
+            "Experts"
+          ],
+          [
+            "Kendre Miller",
+            "RB40",
+            "RB91",
+            "RB70 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Emanuel Wilson",
+            "RB26",
+            "RB66",
+            "RB101 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Justice Hill",
+            "RB42",
+            "RB68",
+            "RB29 \u00b7 8.8",
+            "Waiver"
+          ],
+          [
+            "Jeremiyah Love",
+            "RB105",
+            "RB37",
+            "RB116 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Emmett Johnson",
+            "RB62",
+            "RB40",
+            "RB3 \u00b7 35.1",
+            "Experts"
+          ],
+          [
+            "Mike Washington Jr.",
+            "RB58",
+            "RB39",
+            "RB45 \u00b7 3.7",
+            "Experts"
+          ],
+          [
+            "Xavier Hutchinson",
+            "WR59",
+            "WR96",
+            "WR16 \u00b7 15.8",
+            "Waiver"
+          ],
+          [
+            "Mack Hollins",
+            "WR52",
+            "WR78",
+            "WR42 \u00b7 9.8",
+            "Waiver"
+          ],
+          [
+            "Xavier Worthy",
+            "WR29",
+            "WR55",
+            "WR132 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Puka Nacua",
+            "WR136",
+            "WR17",
+            "WR142 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Marvin Harrison Jr.",
+            "WR98",
+            "WR58",
+            "WR133 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Ladd McConkey",
+            "WR74",
+            "WR35",
+            "WR131 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Mark Andrews",
+            "TE20",
+            "TE29",
+            "TE2 \u00b7 16.2",
+            "Waiver"
+          ],
+          [
+            "Michael Mayer",
+            "TE15",
+            "TE23",
+            "TE27 \u00b7 3.8",
+            "Experts"
+          ],
+          [
+            "Terrance Ferguson",
+            "TE92",
+            "TE20",
+            "TE103 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Mike Gesicki",
+            "TE32",
+            "TE17",
+            "TE40 \u00b7 1.9",
+            "Waiver"
+          ],
+          [
+            "Juwan Johnson",
+            "TE30",
+            "TE19",
+            "TE24 \u00b7 4.8",
+            "Experts"
+          ]
+        ]
+      }
+    }
+  ]
+}
