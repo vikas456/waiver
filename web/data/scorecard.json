@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-11-22T20:55:07+00:00",
+ "updated": "2026-11-24T22:50:09+00:00",
  "weeks": [
   {
    "week": 2,
@@ -2602,11 +2602,245 @@
      "closer": "experts"
     }
    ]
+  },
+  {
+   "week": 11,
+   "overall": {
+    "site": 0.8745,
+    "consensus": 0.8087,
+    "last4": 0.7903
+   },
+   "positions": {
+    "QB": {
+     "site": 0.892,
+     "consensus": 0.8892,
+     "last4": 0.7794,
+     "pairs": 1056
+    },
+    "RB": {
+     "site": 0.9075,
+     "consensus": 0.8528,
+     "last4": 0.8412,
+     "pairs": 4225
+    },
+    "TE": {
+     "site": 0.8483,
+     "consensus": 0.7094,
+     "last4": 0.7628,
+     "pairs": 3052
+    },
+    "WR": {
+     "site": 0.8501,
+     "consensus": 0.7833,
+     "last4": 0.7779,
+     "pairs": 10944
+    }
+   },
+   "calls": [
+    {
+     "id": "00-0039163",
+     "name": "C.J. Stroud",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 4,
+     "consensusRank": 11,
+     "finish": 7,
+     "points": 20.5,
+     "closer": "model"
+    },
+    {
+     "id": "00-0033873",
+     "name": "Patrick Mahomes",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 3,
+     "consensusRank": 9,
+     "finish": 2,
+     "points": 25.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039732",
+     "name": "Bo Nix",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 11,
+     "consensusRank": 16,
+     "finish": 21,
+     "points": 11.5,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0023459",
+     "name": "Aaron Rodgers",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 22,
+     "consensusRank": 17,
+     "finish": 13,
+     "points": 16.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038551",
+     "name": "Kendre Miller",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 45,
+     "consensusRank": 75,
+     "finish": 63,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0037263",
+     "name": "Tyler Allgeier",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 21,
+     "consensusRank": 45,
+     "finish": 45,
+     "points": 2.3,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0041027",
+     "name": "Jeremiyah Love",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 101,
+     "consensusRank": 39,
+     "finish": 113,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040730",
+     "name": "RJ Harvey",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 97,
+     "consensusRank": 48,
+     "finish": 104,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034844",
+     "name": "Saquon Barkley",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 44,
+     "consensusRank": 21,
+     "finish": 16,
+     "points": 13.5,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039880",
+     "name": "Malik Washington",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 34,
+     "consensusRank": 57,
+     "finish": 49,
+     "points": 7.1,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039894",
+     "name": "Xavier Worthy",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 36,
+     "consensusRank": 56,
+     "finish": 28,
+     "points": 11.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039849",
+     "name": "Marvin Harrison Jr.",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 101,
+     "consensusRank": 60,
+     "finish": 124,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038129",
+     "name": "Cade Otton",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 13,
+     "consensusRank": 36,
+     "finish": 45,
+     "points": 1.8,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0040736",
+     "name": "Mason Taylor",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 20,
+     "consensusRank": 31,
+     "finish": 26,
+     "points": 4.5,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0034753",
+     "name": "Mark Andrews",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 10,
+     "consensusRank": 17,
+     "finish": 32,
+     "points": 3.4,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0034829",
+     "name": "Mike Gesicki",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 37,
+     "consensusRank": 20,
+     "finish": 6,
+     "points": 12.7,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0036040",
+     "name": "Juwan Johnson",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 32,
+     "consensusRank": 18,
+     "finish": 60,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038933",
+     "name": "Dalton Kincaid",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 23,
+     "consensusRank": 11,
+     "finish": 80,
+     "points": 0.0,
+     "closer": "model"
+    }
+   ]
   }
  ],
  "calls": {
-  "model": 125,
-  "experts": 81,
+  "model": 133,
+  "experts": 91,
   "even": 1
  }
 }

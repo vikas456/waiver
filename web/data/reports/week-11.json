@@ -1,0 +1,203 @@
+{
+  "week": 11,
+  "season": 2026,
+  "title": "Week 11: how the picks actually did",
+  "date": "24 November 2026",
+  "summary": "In week 11, Waiver ordered players correctly 87.5% of the time, ahead of expert consensus on 80.9%.",
+  "sections": [
+    {
+      "heading": "Against the experts",
+      "paragraphs": [
+        "Every pair of players at the same position whose scores finished at least two points apart, and how often each source put them in the right order. A player whose team played and who did not counts as the zero he scored."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "87.5%"
+          ],
+          [
+            "Expert consensus",
+            "80.9%"
+          ],
+          [
+            "Going by recent points",
+            "79.0%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Against Sleeper's projections",
+      "paragraphs": [
+        "Over the 324 players both Waiver and Sleeper projected, scored the same way on the same games. Sleeper's numbers were captured before the games."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "75.6%"
+          ],
+          [
+            "Sleeper",
+            "77.2%"
+          ]
+        ]
+      },
+      "notes": [
+        "11598 pairs counted."
+      ]
+    },
+    {
+      "heading": "The calls against consensus",
+      "paragraphs": [
+        "The players Waiver ranked furthest from the experts before the week. It was nearer the finish on 8 of 18."
+      ],
+      "table": {
+        "columns": [
+          "Player",
+          "Waiver",
+          "Experts",
+          "Finished",
+          "Nearer"
+        ],
+        "rows": [
+          [
+            "C.J. Stroud",
+            "QB4",
+            "QB11",
+            "QB7 \u00b7 20.5",
+            "Waiver"
+          ],
+          [
+            "Patrick Mahomes",
+            "QB3",
+            "QB9",
+            "QB2 \u00b7 25.0",
+            "Waiver"
+          ],
+          [
+            "Bo Nix",
+            "QB11",
+            "QB16",
+            "QB21 \u00b7 11.5",
+            "Experts"
+          ],
+          [
+            "Aaron Rodgers",
+            "QB22",
+            "QB17",
+            "QB13 \u00b7 16.0",
+            "Experts"
+          ],
+          [
+            "Kendre Miller",
+            "RB45",
+            "RB75",
+            "RB63 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Tyler Allgeier",
+            "RB21",
+            "RB45",
+            "RB45 \u00b7 2.3",
+            "Experts"
+          ],
+          [
+            "Jeremiyah Love",
+            "RB101",
+            "RB39",
+            "RB113 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "RJ Harvey",
+            "RB97",
+            "RB48",
+            "RB104 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Saquon Barkley",
+            "RB44",
+            "RB21",
+            "RB16 \u00b7 13.5",
+            "Experts"
+          ],
+          [
+            "Malik Washington",
+            "WR34",
+            "WR57",
+            "WR49 \u00b7 7.1",
+            "Experts"
+          ],
+          [
+            "Xavier Worthy",
+            "WR36",
+            "WR56",
+            "WR28 \u00b7 11.8",
+            "Waiver"
+          ],
+          [
+            "Marvin Harrison Jr.",
+            "WR101",
+            "WR60",
+            "WR124 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Cade Otton",
+            "TE13",
+            "TE36",
+            "TE45 \u00b7 1.8",
+            "Experts"
+          ],
+          [
+            "Mason Taylor",
+            "TE20",
+            "TE31",
+            "TE26 \u00b7 4.5",
+            "Experts"
+          ],
+          [
+            "Mark Andrews",
+            "TE10",
+            "TE17",
+            "TE32 \u00b7 3.4",
+            "Experts"
+          ],
+          [
+            "Mike Gesicki",
+            "TE37",
+            "TE20",
+            "TE6 \u00b7 12.7",
+            "Experts"
+          ],
+          [
+            "Juwan Johnson",
+            "TE32",
+            "TE18",
+            "TE60 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Dalton Kincaid",
+            "TE23",
+            "TE11",
+            "TE80 \u00b7 0.0",
+            "Waiver"
+          ]
+        ]
+      }
+    }
+  ]
+}
