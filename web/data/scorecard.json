@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-11-29T22:00:31+00:00",
+ "updated": "2026-12-02T11:25:31+00:00",
  "weeks": [
   {
    "week": 2,
@@ -2836,11 +2836,311 @@
      "closer": "model"
     }
    ]
+  },
+  {
+   "week": 12,
+   "overall": {
+    "site": 0.8708,
+    "consensus": 0.7985,
+    "last4": 0.7578
+   },
+   "positions": {
+    "QB": {
+     "site": 0.8426,
+     "consensus": 0.8261,
+     "last4": 0.6561,
+     "pairs": 1576
+    },
+    "RB": {
+     "site": 0.9147,
+     "consensus": 0.8407,
+     "last4": 0.8273,
+     "pairs": 6510
+    },
+    "TE": {
+     "site": 0.8524,
+     "consensus": 0.7502,
+     "last4": 0.7623,
+     "pairs": 4059
+    },
+    "WR": {
+     "site": 0.8733,
+     "consensus": 0.7771,
+     "last4": 0.7855,
+     "pairs": 15388
+    }
+   },
+   "calls": [
+    {
+     "id": "00-0039163",
+     "name": "C.J. Stroud",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 3,
+     "consensusRank": 10,
+     "finish": 4,
+     "points": 24.5,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039917",
+     "name": "Michael Penix Jr.",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 20,
+     "consensusRank": 26,
+     "finish": 27,
+     "points": 6.7,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0033077",
+     "name": "Dak Prescott",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 1,
+     "consensusRank": 6,
+     "finish": 2,
+     "points": 25.5,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039923",
+     "name": "J.J. McCarthy",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 24,
+     "consensusRank": 17,
+     "finish": 19,
+     "points": 12.6,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0037834",
+     "name": "Brock Purdy",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 9,
+     "consensusRank": 3,
+     "finish": 56,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036442",
+     "name": "Joe Burrow",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 6,
+     "consensusRank": 2,
+     "finish": 7,
+     "points": 19.1,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038797",
+     "name": "Emanuel Wilson",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 27,
+     "consensusRank": 71,
+     "finish": 86,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038551",
+     "name": "Kendre Miller",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 45,
+     "consensusRank": 81,
+     "finish": 96,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0041013",
+     "name": "Emmett Johnson",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 10,
+     "consensusRank": 29,
+     "finish": 12,
+     "points": 19.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041027",
+     "name": "Jeremiyah Love",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 91,
+     "consensusRank": 45,
+     "finish": 136,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034844",
+     "name": "Saquon Barkley",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 47,
+     "consensusRank": 23,
+     "finish": 68,
+     "points": 0.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041052",
+     "name": "Kaelon Black",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 55,
+     "consensusRank": 37,
+     "finish": 70,
+     "points": 0.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0033555",
+     "name": "Mack Hollins",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 48,
+     "consensusRank": 90,
+     "finish": 26,
+     "points": 12.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038621",
+     "name": "DeMario Douglas",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 43,
+     "consensusRank": 65,
+     "finish": 66,
+     "points": 4.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039424",
+     "name": "Devaughn Vele",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 40,
+     "consensusRank": 62,
+     "finish": 29,
+     "points": 11.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0035676",
+     "name": "A.J. Brown",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 203,
+     "consensusRank": 50,
+     "finish": 162,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0031381",
+     "name": "Davante Adams",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 78,
+     "consensusRank": 33,
+     "finish": 148,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038997",
+     "name": "Josh Downs",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 59,
+     "consensusRank": 26,
+     "finish": 83,
+     "points": 2.3,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040736",
+     "name": "Mason Taylor",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 16,
+     "consensusRank": 30,
+     "finish": 17,
+     "points": 8.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038129",
+     "name": "Cade Otton",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 20,
+     "consensusRank": 33,
+     "finish": 10,
+     "points": 11.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039066",
+     "name": "Michael Mayer",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 15,
+     "consensusRank": 24,
+     "finish": 3,
+     "points": 18.3,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036040",
+     "name": "Juwan Johnson",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 43,
+     "consensusRank": 20,
+     "finish": 57,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0033110",
+     "name": "Tyler Higbee",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 30,
+     "consensusRank": 17,
+     "finish": 38,
+     "points": 2.4,
+     "closer": "model"
+    },
+    {
+     "id": "00-0031610",
+     "name": "Darren Waller",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 31,
+     "consensusRank": 22,
+     "finish": 39,
+     "points": 2.4,
+     "closer": "model"
+    }
+   ]
   }
  ],
  "calls": {
-  "model": 133,
-  "experts": 91,
+  "model": 152,
+  "experts": 96,
   "even": 1
  }
 }
