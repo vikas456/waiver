@@ -1,0 +1,231 @@
+{
+  "week": 13,
+  "season": 2026,
+  "title": "Week 13: how the picks actually did",
+  "date": "08 December 2026",
+  "summary": "In week 13, Waiver ordered players correctly 89.1% of the time, ahead of expert consensus on 80.4%.",
+  "sections": [
+    {
+      "heading": "Against the experts",
+      "paragraphs": [
+        "Every pair of players at the same position whose scores finished at least two points apart, and how often each source put them in the right order. A player whose team played and who did not counts as the zero he scored."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "89.1%"
+          ],
+          [
+            "Expert consensus",
+            "80.4%"
+          ],
+          [
+            "Going by recent points",
+            "77.4%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Against Sleeper's projections",
+      "paragraphs": [
+        "Over the 342 players both Waiver and Sleeper projected, scored the same way on the same games. Sleeper's numbers were captured before the games."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "81.2%"
+          ],
+          [
+            "Sleeper",
+            "75.8%"
+          ]
+        ]
+      },
+      "notes": [
+        "12793 pairs counted."
+      ]
+    },
+    {
+      "heading": "The calls against consensus",
+      "paragraphs": [
+        "The players Waiver ranked furthest from the experts before the week. It was nearer the finish on 14 of 22."
+      ],
+      "table": {
+        "columns": [
+          "Player",
+          "Waiver",
+          "Experts",
+          "Finished",
+          "Nearer"
+        ],
+        "rows": [
+          [
+            "Dak Prescott",
+            "QB1",
+            "QB8",
+            "QB26 \u00b7 7.8",
+            "Experts"
+          ],
+          [
+            "Bo Nix",
+            "QB11",
+            "QB18",
+            "QB4 \u00b7 22.4",
+            "Waiver"
+          ],
+          [
+            "Jayden Daniels",
+            "QB21",
+            "QB11",
+            "QB30 \u00b7 0.4",
+            "Waiver"
+          ],
+          [
+            "J.J. McCarthy",
+            "QB22",
+            "QB17",
+            "QB15 \u00b7 14.0",
+            "Experts"
+          ],
+          [
+            "Tyler Shough",
+            "QB23",
+            "QB19",
+            "QB58 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Pierre Strong",
+            "RB48",
+            "RB103",
+            "RB83 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Kendre Miller",
+            "RB44",
+            "RB95",
+            "RB56 \u00b7 1.8",
+            "Waiver"
+          ],
+          [
+            "Emanuel Wilson",
+            "RB26",
+            "RB75",
+            "RB21 \u00b7 11.2",
+            "Waiver"
+          ],
+          [
+            "Kenny Gainwell",
+            "RB142",
+            "RB47",
+            "RB97 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Jeremiyah Love",
+            "RB80",
+            "RB45",
+            "RB124 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Kaelon Black",
+            "RB67",
+            "RB38",
+            "RB40 \u00b7 4.1",
+            "Experts"
+          ],
+          [
+            "Mack Hollins",
+            "WR44",
+            "WR82",
+            "WR38 \u00b7 9.2",
+            "Waiver"
+          ],
+          [
+            "Devaughn Vele",
+            "WR39",
+            "WR58",
+            "WR24 \u00b7 12.0",
+            "Waiver"
+          ],
+          [
+            "Jerry Jeudy",
+            "WR59",
+            "WR74",
+            "WR37 \u00b7 9.2",
+            "Waiver"
+          ],
+          [
+            "Chimere Dike",
+            "WR224",
+            "WR53",
+            "WR177 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Davante Adams",
+            "WR94",
+            "WR35",
+            "WR110 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Josh Downs",
+            "WR48",
+            "WR26",
+            "WR18 \u00b7 16.6",
+            "Experts"
+          ],
+          [
+            "Cade Otton",
+            "TE15",
+            "TE35",
+            "TE14 \u00b7 9.8",
+            "Waiver"
+          ],
+          [
+            "Gunnar Helm",
+            "TE24",
+            "TE38",
+            "TE96 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Mike Gesicki",
+            "TE33",
+            "TE15",
+            "TE41 \u00b7 2.2",
+            "Waiver"
+          ],
+          [
+            "Pat Freiermuth",
+            "TE30",
+            "TE18",
+            "TE7 \u00b7 12.8",
+            "Experts"
+          ],
+          [
+            "Colby Parkinson",
+            "TE34",
+            "TE22",
+            "TE19 \u00b7 6.9",
+            "Experts"
+          ]
+        ]
+      }
+    }
+  ]
+}
