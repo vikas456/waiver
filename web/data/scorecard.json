@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-14T05:25:24+00:00",
+ "updated": "2026-12-16T06:12:17+00:00",
  "weeks": [
   {
    "week": 2,
@@ -3414,11 +3414,289 @@
      "closer": "experts"
     }
    ]
+  },
+  {
+   "week": 14,
+   "overall": {
+    "site": 0.8853,
+    "consensus": 0.808,
+    "last4": 0.7556
+   },
+   "positions": {
+    "QB": {
+     "site": 0.8942,
+     "consensus": 0.8655,
+     "last4": 0.7075,
+     "pairs": 1494
+    },
+    "RB": {
+     "site": 0.8823,
+     "consensus": 0.8344,
+     "last4": 0.7986,
+     "pairs": 5820
+    },
+    "TE": {
+     "site": 0.8783,
+     "consensus": 0.7443,
+     "last4": 0.7242,
+     "pairs": 4478
+    },
+    "WR": {
+     "site": 0.8864,
+     "consensus": 0.7879,
+     "last4": 0.7922,
+     "pairs": 15331
+    }
+   },
+   "calls": [
+    {
+     "id": "00-0034855",
+     "name": "Baker Mayfield",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 8,
+     "consensusRank": 23,
+     "finish": 6,
+     "points": 28.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036355",
+     "name": "Justin Herbert",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 14,
+     "consensusRank": 26,
+     "finish": 2,
+     "points": 32.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034771",
+     "name": "Mason Rudolph",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 22,
+     "consensusRank": 30,
+     "finish": 25,
+     "points": 7.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 32,
+     "consensusRank": 13,
+     "finish": 19,
+     "points": 14.7,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039164",
+     "name": "Anthony Richardson",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 23,
+     "consensusRank": 16,
+     "finish": 8,
+     "points": 26.5,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0036264",
+     "name": "Jordan Love",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 12,
+     "consensusRank": 5,
+     "finish": 5,
+     "points": 29.3,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038098",
+     "name": "Pierre Strong",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 45,
+     "consensusRank": 104,
+     "finish": 88,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039405",
+     "name": "Jawhar Jordan",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 48,
+     "consensusRank": 88,
+     "finish": 40,
+     "points": 6.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041052",
+     "name": "Kaelon Black",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 72,
+     "consensusRank": 41,
+     "finish": 19,
+     "points": 13.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0040198",
+     "name": "Ollie Gordon II",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 40,
+     "consensusRank": 23,
+     "finish": 110,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038544",
+     "name": "Quentin Johnston",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 51,
+     "consensusRank": 90,
+     "finish": 8,
+     "points": 24.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036407",
+     "name": "Jerry Jeudy",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 52,
+     "consensusRank": 72,
+     "finish": 75,
+     "points": 3.5,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 23,
+     "consensusRank": 42,
+     "finish": 26,
+     "points": 14.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0031381",
+     "name": "Davante Adams",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 101,
+     "consensusRank": 30,
+     "finish": 141,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041037",
+     "name": "Denzel Boston",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 73,
+     "consensusRank": 35,
+     "finish": 79,
+     "points": 3.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038997",
+     "name": "Josh Downs",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 55,
+     "consensusRank": 23,
+     "finish": 73,
+     "points": 3.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0037005",
+     "name": "Tommy Tremble",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 23,
+     "consensusRank": 43,
+     "finish": 1,
+     "points": 25.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040736",
+     "name": "Mason Taylor",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 16,
+     "consensusRank": 34,
+     "finish": 12,
+     "points": 9.4,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040584",
+     "name": "Gunnar Helm",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 24,
+     "consensusRank": 39,
+     "finish": 7,
+     "points": 14.3,
+     "closer": "model"
+    },
+    {
+     "id": "00-0031610",
+     "name": "Darren Waller",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 34,
+     "consensusRank": 17,
+     "finish": 81,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034351",
+     "name": "Dallas Goedert",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 32,
+     "consensusRank": 19,
+     "finish": 75,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040126",
+     "name": "Colston Loveland",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 25,
+     "consensusRank": 15,
+     "finish": 92,
+     "points": 0.0,
+     "closer": "model"
+    }
+   ]
   }
  ],
  "calls": {
-  "model": 166,
-  "experts": 104,
+  "model": 182,
+  "experts": 110,
   "even": 1
  }
 }
