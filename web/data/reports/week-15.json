@@ -1,0 +1,245 @@
+{
+  "week": 15,
+  "season": 2026,
+  "title": "Week 15: how the picks actually did",
+  "date": "22 December 2026",
+  "summary": "In week 15, Waiver ordered players correctly 89.9% of the time, ahead of expert consensus on 84.4%.",
+  "sections": [
+    {
+      "heading": "Against the experts",
+      "paragraphs": [
+        "Every pair of players at the same position whose scores finished at least two points apart, and how often each source put them in the right order. A player whose team played and who did not counts as the zero he scored."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "89.9%"
+          ],
+          [
+            "Expert consensus",
+            "84.4%"
+          ],
+          [
+            "Going by recent points",
+            "80.7%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Against Sleeper's projections",
+      "paragraphs": [
+        "Over the 395 players both Waiver and Sleeper projected, scored the same way on the same games. Sleeper's numbers were captured before the games."
+      ],
+      "table": {
+        "columns": [
+          "Source",
+          "Right order"
+        ],
+        "rows": [
+          [
+            "Waiver",
+            "80.4%"
+          ],
+          [
+            "Sleeper",
+            "80.1%"
+          ]
+        ]
+      },
+      "notes": [
+        "16996 pairs counted."
+      ]
+    },
+    {
+      "heading": "The calls against consensus",
+      "paragraphs": [
+        "The players Waiver ranked furthest from the experts before the week. It was nearer the finish on 18 of 24."
+      ],
+      "table": {
+        "columns": [
+          "Player",
+          "Waiver",
+          "Experts",
+          "Finished",
+          "Nearer"
+        ],
+        "rows": [
+          [
+            "Sam Darnold",
+            "QB10",
+            "QB22",
+            "QB14 \u00b7 16.7",
+            "Waiver"
+          ],
+          [
+            "Justin Herbert",
+            "QB14",
+            "QB24",
+            "QB10 \u00b7 22.4",
+            "Waiver"
+          ],
+          [
+            "Matthew Stafford",
+            "QB18",
+            "QB27",
+            "QB19 \u00b7 15.0",
+            "Waiver"
+          ],
+          [
+            "Jayden Daniels",
+            "QB29",
+            "QB12",
+            "QB21 \u00b7 13.8",
+            "Waiver"
+          ],
+          [
+            "Trevor Lawrence",
+            "QB24",
+            "QB8",
+            "QB48 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Shedeur Sanders",
+            "QB21",
+            "QB15",
+            "QB31 \u00b7 4.5",
+            "Waiver"
+          ],
+          [
+            "Pierre Strong",
+            "RB46",
+            "RB102",
+            "RB86 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Kendre Miller",
+            "RB43",
+            "RB97",
+            "RB101 \u00b7 0.0",
+            "Experts"
+          ],
+          [
+            "Jawhar Jordan",
+            "RB44",
+            "RB66",
+            "RB58 \u00b7 2.0",
+            "Experts"
+          ],
+          [
+            "Jeremiyah Love",
+            "RB84",
+            "RB26",
+            "RB144 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Sean Tucker",
+            "RB90",
+            "RB47",
+            "RB7 \u00b7 21.3",
+            "Experts"
+          ],
+          [
+            "Kaytron Allen",
+            "RB73",
+            "RB44",
+            "RB67 \u00b7 0.7",
+            "Waiver"
+          ],
+          [
+            "Quentin Johnston",
+            "WR43",
+            "WR69",
+            "WR37 \u00b7 12.2",
+            "Waiver"
+          ],
+          [
+            "Omar Cooper Jr.",
+            "WR30",
+            "WR50",
+            "WR89 \u00b7 2.4",
+            "Experts"
+          ],
+          [
+            "Tre Tucker",
+            "WR38",
+            "WR56",
+            "WR46 \u00b7 9.5",
+            "Waiver"
+          ],
+          [
+            "Davante Adams",
+            "WR151",
+            "WR38",
+            "WR147 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Denzel Boston",
+            "WR70",
+            "WR36",
+            "WR86 \u00b7 2.6",
+            "Waiver"
+          ],
+          [
+            "Josh Downs",
+            "WR50",
+            "WR26",
+            "WR102 \u00b7 1.6",
+            "Waiver"
+          ],
+          [
+            "Mason Taylor",
+            "TE14",
+            "TE27",
+            "TE13 \u00b7 13.7",
+            "Waiver"
+          ],
+          [
+            "Tommy Tremble",
+            "TE22",
+            "TE29",
+            "TE4 \u00b7 17.0",
+            "Waiver"
+          ],
+          [
+            "Kyle Pitts",
+            "TE9",
+            "TE13",
+            "TE3 \u00b7 17.7",
+            "Waiver"
+          ],
+          [
+            "Colston Loveland",
+            "TE24",
+            "TE14",
+            "TE102 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Mike Gesicki",
+            "TE30",
+            "TE21",
+            "TE65 \u00b7 0.0",
+            "Waiver"
+          ],
+          [
+            "Juwan Johnson",
+            "TE29",
+            "TE24",
+            "TE16 \u00b7 11.5",
+            "Experts"
+          ]
+        ]
+      }
+    }
+  ]
+}

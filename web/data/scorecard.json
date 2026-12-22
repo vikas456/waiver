@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-20T19:00:05+00:00",
+ "updated": "2026-12-22T19:43:53+00:00",
  "weeks": [
   {
    "week": 2,
@@ -3692,11 +3692,311 @@
      "closer": "model"
     }
    ]
+  },
+  {
+   "week": 15,
+   "overall": {
+    "site": 0.899,
+    "consensus": 0.8436,
+    "last4": 0.8065
+   },
+   "positions": {
+    "QB": {
+     "site": 0.9009,
+     "consensus": 0.8739,
+     "last4": 0.77,
+     "pairs": 1887
+    },
+    "RB": {
+     "site": 0.907,
+     "consensus": 0.8727,
+     "last4": 0.8471,
+     "pairs": 6859
+    },
+    "TE": {
+     "site": 0.9114,
+     "consensus": 0.8213,
+     "last4": 0.8189,
+     "pairs": 4539
+    },
+    "WR": {
+     "site": 0.8766,
+     "consensus": 0.8066,
+     "last4": 0.7899,
+     "pairs": 16911
+    }
+   },
+   "calls": [
+    {
+     "id": "00-0034869",
+     "name": "Sam Darnold",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 10,
+     "consensusRank": 22,
+     "finish": 14,
+     "points": 16.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036355",
+     "name": "Justin Herbert",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 14,
+     "consensusRank": 24,
+     "finish": 10,
+     "points": 22.4,
+     "closer": "model"
+    },
+    {
+     "id": "00-0026498",
+     "name": "Matthew Stafford",
+     "position": "QB",
+     "side": "higher",
+     "modelRank": 18,
+     "consensusRank": 27,
+     "finish": 19,
+     "points": 15.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 29,
+     "consensusRank": 12,
+     "finish": 21,
+     "points": 13.8,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036971",
+     "name": "Trevor Lawrence",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 24,
+     "consensusRank": 8,
+     "finish": 48,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040668",
+     "name": "Shedeur Sanders",
+     "position": "QB",
+     "side": "lower",
+     "modelRank": 21,
+     "consensusRank": 15,
+     "finish": 31,
+     "points": 4.5,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038098",
+     "name": "Pierre Strong",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 46,
+     "consensusRank": 102,
+     "finish": 86,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038551",
+     "name": "Kendre Miller",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 43,
+     "consensusRank": 97,
+     "finish": 101,
+     "points": 0.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0039405",
+     "name": "Jawhar Jordan",
+     "position": "RB",
+     "side": "higher",
+     "modelRank": 44,
+     "consensusRank": 66,
+     "finish": 58,
+     "points": 2.0,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0041027",
+     "name": "Jeremiyah Love",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 84,
+     "consensusRank": 26,
+     "finish": 144,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038951",
+     "name": "Sean Tucker",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 90,
+     "consensusRank": 47,
+     "finish": 7,
+     "points": 21.3,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0041096",
+     "name": "Kaytron Allen",
+     "position": "RB",
+     "side": "lower",
+     "modelRank": 73,
+     "consensusRank": 44,
+     "finish": 67,
+     "points": 0.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038544",
+     "name": "Quentin Johnston",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 43,
+     "consensusRank": 69,
+     "finish": 37,
+     "points": 12.2,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041511",
+     "name": "Omar Cooper Jr.",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 30,
+     "consensusRank": 50,
+     "finish": 89,
+     "points": 2.4,
+     "closer": "experts"
+    },
+    {
+     "id": "00-0038563",
+     "name": "Tre Tucker",
+     "position": "WR",
+     "side": "higher",
+     "modelRank": 38,
+     "consensusRank": 56,
+     "finish": 46,
+     "points": 9.5,
+     "closer": "model"
+    },
+    {
+     "id": "00-0031381",
+     "name": "Davante Adams",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 151,
+     "consensusRank": 38,
+     "finish": 147,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0041037",
+     "name": "Denzel Boston",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 70,
+     "consensusRank": 36,
+     "finish": 86,
+     "points": 2.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0038997",
+     "name": "Josh Downs",
+     "position": "WR",
+     "side": "lower",
+     "modelRank": 50,
+     "consensusRank": 26,
+     "finish": 102,
+     "points": 1.6,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040736",
+     "name": "Mason Taylor",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 14,
+     "consensusRank": 27,
+     "finish": 13,
+     "points": 13.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0037005",
+     "name": "Tommy Tremble",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 22,
+     "consensusRank": 29,
+     "finish": 4,
+     "points": 17.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036970",
+     "name": "Kyle Pitts",
+     "position": "TE",
+     "side": "higher",
+     "modelRank": 9,
+     "consensusRank": 13,
+     "finish": 3,
+     "points": 17.7,
+     "closer": "model"
+    },
+    {
+     "id": "00-0040126",
+     "name": "Colston Loveland",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 24,
+     "consensusRank": 14,
+     "finish": 102,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0034829",
+     "name": "Mike Gesicki",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 30,
+     "consensusRank": 21,
+     "finish": 65,
+     "points": 0.0,
+     "closer": "model"
+    },
+    {
+     "id": "00-0036040",
+     "name": "Juwan Johnson",
+     "position": "TE",
+     "side": "lower",
+     "modelRank": 29,
+     "consensusRank": 24,
+     "finish": 16,
+     "points": 11.5,
+     "closer": "experts"
+    }
+   ]
   }
  ],
  "calls": {
-  "model": 182,
-  "experts": 110,
+  "model": 200,
+  "experts": 116,
   "even": 1
  }
 }
